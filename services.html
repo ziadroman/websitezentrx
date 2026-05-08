@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>zentrx | الخدمات</title>
+    <meta name="description" content="خدمات zentrx الرقمية: إعلانات ممولة، إدارة سوشيال ميديا، وتصميم بوسترات إعلانية." />
+
+    <!-- خط حديث (Modern Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- ملف التنسيق الرئيسي -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- أشكال خلفية متوهجة (Liquid/Blob Shapes) -->
+    <div class="bg-blobs" aria-hidden="true">
+      <div class="blob" style="top:-120px; right:-120px;"></div>
+      <div class="blob b2" style="bottom:-180px; left:-140px;"></div>
+      <div class="blob b3" style="top:38%; left:58%;"></div>
+    </div>
+
+    <!-- قسم شريط التنقل العلوي (Navbar) -->
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="zentrx home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>
+            zentrx
+            <small>متجر خدمات رقمية</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a class="chip" href="index.html">الرئيسية</a>
+          <a class="chip is-active" href="services.html">الخدمات</a>
+          <a class="chip" href="about.html">من نحن</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- قسم عنوان الصفحة -->
+      <section class="hero" style="padding-bottom: 18px;">
+        <div class="container">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span> اختر الخدمة المناسبة — وابدأ فورًا</span>
+          <h1 class="headline" style="margin-top: 12px;">الخدمات</h1>
+          <p class="subhead">
+            خدماتنا مبنية لتناسب المشاريع الصغيرة والمتوسطة والبراندات التي تريد نتائج حقيقية. كل كرت يحتوي على صورة/وصف مختصر + زر “اطلب الآن”
+            وبجانبه السعر.
+          </p>
+        </div>
+      </section>
+
+      <!-- قسم البطاقات (Cards) -->
+      <section class="section" style="padding-top: 10px;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">قائمة الخدمات</h2>
+              <p class="section-desc">3 خدمات تجريبية كما طُلب. يمكن لاحقًا زيادة الخدمات بنفس القالب.</p>
+            </div>
+          </div>
+
+          <div class="cards" role="list">
+            <!-- خدمة: الاعلانات الممولة -->
+            <article class="card" role="listitem">
+              <div class="thumb">
+                <span class="thumb-badge"><span class="icon" aria-hidden="true"></span> الإعلانات الممولة</span>
+              </div>
+              <div class="card-body">
+                <h3>إعلانات ممولة (Meta / Google) — إطلاق سريع</h3>
+                <p>إعداد حملة + استهداف + تتبع + تحسينات أولية لرفع النتائج وتقليل الهدر في الميزانية.</p>
+                <div class="card-footer">
+                  <a class="btn btn-accent" href="#">اطلب الآن</a>
+                  <div class="price"><small>السعر</small> 49$</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- خدمة: ادارة صفحات السوشيال ميديا -->
+            <article class="card" role="listitem">
+              <div class="thumb">
+                <span class="thumb-badge"><span class="icon" aria-hidden="true"></span> إدارة السوشيال ميديا</span>
+              </div>
+              <div class="card-body">
+                <h3>إدارة صفحات + خطة محتوى أسبوعية</h3>
+                <p>تنظيم المحتوى، كتابة كابتشن احترافي، متابعة الرسائل/التعليقات، وتحسين أسلوب التواصل.</p>
+                <div class="card-footer">
+                  <a class="btn btn-accent" href="#">اطلب الآن</a>
+                  <div class="price"><small>السعر</small> 79$</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- خدمة: تصميم البوسترات الاعلانيه -->
+            <article class="card" role="listitem">
+              <div class="thumb">
+                <span class="thumb-badge"><span class="icon" aria-hidden="true"></span> تصميم البوسترات</span>
+              </div>
+              <div class="card-body">
+                <h3>تصميم بوسترات إعلانية — ستايل Tech Luxury</h3>
+                <p>تصميم عالي الجودة مناسب للسوشيال، مع نسخة/نسخ متعددة للمقاسات الأكثر استخدامًا.</p>
+                <div class="card-footer">
+                  <a class="btn btn-accent" href="#">اطلب الآن</a>
+                  <div class="price"><small>السعر</small> 25$</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- قسم التذييل (Footer) -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <section aria-label="الدفع المعتمد">
+            <h3 class="foot-title">طرق الدفع المعتمدة</h3>
+            <p class="foot-text">ندعم بوابات دفع موثوقة لتجربة شراء آمنة وسريعة.</p>
+            <div class="badges" aria-label="شعارات الدفع">
+              <span class="badge">VISA</span>
+              <span class="badge">Mastercard</span>
+              <span class="badge">PayPal</span>
+              <span class="badge">Wise</span>
+              <span class="badge">Payoneer</span>
+            </div>
+          </section>
+
+          <!-- جزء السياسات والخدمات -->
+          <section aria-label="روابط مهمة">
+            <h3 class="foot-title">السياسات والخدمات</h3>
+            <div class="foot-links">
+              <a href="#" aria-label="سياسة الخصوصية">سياسة الخصوصية</a>
+              <a href="#" aria-label="الشروط والأحكام">الشروط والأحكام</a>
+              <a href="services.html">الخدمات</a>
+              <a href="#" aria-label="سياسة الاسترجاع">سياسة الاسترجاع</a>
+            </div>
+          </section>
+
+          <!-- جزء الفريق (الاشخاص) -->
+          <section aria-label="فريق العمل">
+            <h3 class="foot-title">فريق zentrx</h3>
+            <div class="team">
+              <div class="person">
+                <div>
+                  <strong>Sarah A.</strong>
+                  <div class="role">Media Buyer</div>
+                </div>
+                <span class="badge">Ads</span>
+              </div>
+              <div class="person">
+                <div>
+                  <strong>Omar M.</strong>
+                  <div class="role">Social Manager</div>
+                </div>
+                <span class="badge">Social</span>
+              </div>
+              <div class="person">
+                <div>
+                  <strong>Lina K.</strong>
+                  <div class="role">Graphic Designer</div>
+                </div>
+                <span class="badge">Design</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="fineprint">
+          © <span>zentrx</span> — متجر خدمات رقمية. جميع الحقوق محفوظة.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
